@@ -1,0 +1,151 @@
+{
+  "domain": "gwas.ai",
+  "primaryEmail": "mail@gwas.ai",
+  "sites": [
+    {
+      "alias": "admin@gwas.ai",
+      "hostname": "admin.gwas.ai",
+      "website": "restricted-planned"
+    },
+    {
+      "alias": "agent@gwas.ai",
+      "hostname": "agent.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "api@gwas.ai",
+      "hostname": "api.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "app@gwas.ai",
+      "hostname": "app.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "auth@gwas.ai",
+      "hostname": "auth.gwas.ai",
+      "website": "restricted-planned"
+    },
+    {
+      "alias": "bank@gwas.ai",
+      "hostname": "bank.gwas.ai",
+      "website": "restricted-planned"
+    },
+    {
+      "alias": "chat@gwas.ai",
+      "hostname": "chat.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "dev@gwas.ai",
+      "hostname": "dev.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "docs@gwas.ai",
+      "hostname": "docs.gwas.ai",
+      "website": "retired"
+    },
+    {
+      "alias": "forum@gwas.ai",
+      "hostname": "forum.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "git@gwas.ai",
+      "hostname": "git.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "jobs@gwas.ai",
+      "hostname": "jobs.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "karma@gwas.ai",
+      "hostname": "karma.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "mcp@gwas.ai",
+      "hostname": "mcp.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "people@gwas.ai",
+      "hostname": "people.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "principal@gwas.ai",
+      "hostname": "principal.gwas.ai",
+      "website": "restricted-planned"
+    },
+    {
+      "alias": "provider@gwas.ai",
+      "hostname": "provider.gwas.ai",
+      "website": "restricted-planned"
+    },
+    {
+      "alias": "report@gwas.ai",
+      "hostname": "report.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "security@gwas.ai",
+      "hostname": "security.gwas.ai",
+      "website": "restricted-planned"
+    },
+    {
+      "alias": "support@gwas.ai",
+      "hostname": "support.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "billing@gwas.ai",
+      "hostname": "billing.gwas.ai",
+      "website": "restricted-planned"
+    },
+    {
+      "alias": "careers@gwas.ai",
+      "hostname": "careers.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "pods@gwas.ai",
+      "hostname": "pods.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "team@gwas.ai",
+      "hostname": "team.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "template@gwas.ai",
+      "hostname": "template.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "tool@gwas.ai",
+      "hostname": "tool.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "wiki@gwas.ai",
+      "hostname": "wiki.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "work@gwas.ai",
+      "hostname": "work.gwas.ai",
+      "website": "planned"
+    },
+    {
+      "alias": "chandler@gwas.ai",
+      "hostname": "chandler.gwas.ai",
+      "website": "planned"
+    }
+  ]
+}
