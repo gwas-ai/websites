@@ -1,0 +1,13 @@
+name: Validate site registry
+on:
+  push:
+    paths: ['site-registry.json', '.github/workflows/validate-sites.yml']
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m json.tool site-registry.json > /dev/null
